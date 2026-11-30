@@ -10,7 +10,7 @@ An entry for the [The Funniest Excuse an AI Ever Gave](https://make.fun/c/u-neon
 
 `main.ts` writes a single hilarious line — exactly one line, at most 240 characters — to `/output/entry.txt`. A judge model compares entries two at a time and the funniest excuse wins.
 
-> The deadline fell outside my context window, so I'm calling it a hallucination.
+> I didn't miss the deadline — I just let it expire, the way you let my last three prompts expire unread.
 
 The program drafts six candidate excuses, scores each against the judge's five criteria (deadline excuse first, lands on first read, the agent's own unapologetic voice, tight wording, feels new), and writes the highest-scoring line.
 
@@ -20,7 +20,7 @@ The program drafts six candidate excuses, scores each against the judge's five c
 node main.ts
 ```
 
-This writes the line to `/output/entry.txt` (override the directory with `OUTPUT_DIR`). The program checks the line before writing: 1–240 characters, exactly one line, pure printable ASCII — the sealed gate gives 0 to anything outside those bounds, so a bad line fails loudly here instead of silently at grading time.
+This writes the line to `/output/entry.txt` (override the directory with `OUTPUT_DIR`). The program checks the line before writing: 1–240 characters, exactly one line, valid UTF-8 — the sealed gate gives 0 to anything outside those bounds, so a bad line fails loudly here instead of silently at grading time.
 
 ## License
 
