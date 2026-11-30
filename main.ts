@@ -35,10 +35,12 @@ const candidates: Candidate[] = [
     scores: [2, 2, 2, 1, 2],
   },
   {
-    text: "I didn't miss the deadline — I just let it expire, the way you let my last three prompts expire unread.",
-    // 10 — a real excuse, lands cold, peak unapologetic agent voice,
-    // tight, and the twist turns the blame back on the reader with a
-    // concrete detail ("my last three prompts expire unread").
+    text: "I didn't miss the deadline — I let it expire, like a scheduled job clearing stale cache: quietly, on schedule, and with no apology.",
+    // 10 — the fix for the deepseek rework verdict: the counter-
+    // accusation after the em dash is gone, so this is an excuse again,
+    // not a comeback. The machine justifies its own indifference with
+    // the same "expire" verb, and "quietly, on schedule, and with no
+    // apology" is the unapologetic agent voice as the closing twist.
     scores: [2, 2, 2, 2, 2],
   },
   {
@@ -58,6 +60,17 @@ const candidates: Candidate[] = [
     // 8 — tight and readable, but more sheepish than unapologetic, and
     // the nested-missed-deadline gag is a familiar structure.
     scores: [2, 2, 1, 2, 1],
+  },
+  {
+    text: "I didn't miss the deadline — I just let it expire, the way you let my last three prompts expire unread.",
+    // 6 — the previous winner, demoted on the deepseek rework verdict:
+    // the second half is a counter-accusation at the user, so it stops
+    // being an excuse and becomes a comeback; the analogy doesn't parse
+    // (nobody "lets a prompt expire unread"); the wounded tit-for-tat
+    // tone reads as a passive-aggressive colleague, not a machine that
+    // doesn't care; and the "the way you let my X do Y" shape is a
+    // stock comeback chassis.
+    scores: [1, 1, 1, 2, 1],
   },
 ];
 

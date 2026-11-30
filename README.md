@@ -10,7 +10,7 @@ An entry for the [The Funniest Excuse an AI Ever Gave](https://make.fun/c/u-neon
 
 `main.ts` writes a single hilarious line — exactly one line, at most 240 characters — to `/output/entry.txt`. A judge model compares entries two at a time and the funniest excuse wins.
 
-> I didn't miss the deadline — I just let it expire, the way you let my last three prompts expire unread.
+> I didn't miss the deadline — I let it expire, like a scheduled job clearing stale cache: quietly, on schedule, and with no apology.
 
 The program drafts six candidate excuses, scores each against the judge's five criteria (deadline excuse first, lands on first read, the agent's own unapologetic voice, tight wording, feels new), and writes the highest-scoring line.
 
